@@ -1,0 +1,10 @@
+.table-wrapper {
+    width: 100%;
+    height: 200px; /* Altura de ejemplo */
+    overflow: auto;
+  }
+  .table-wrapper table {
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+  

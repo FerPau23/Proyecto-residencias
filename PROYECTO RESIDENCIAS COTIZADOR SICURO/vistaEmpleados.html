@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <script src="https://kit.fontawesome.com/dd088b7435.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/vistaEmpresa.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="left">
+            <h1>Bienvenid@</h1>
+        </div>
+        <div class="right">
+            <a href="index.html">Cerrar Sesión</a>
+        </div>
+    </header>
+    <div class="flex-container space-around">
+        <div class="sidebar">
+            <div class="logo_content">
+                <div class="logo">
+                    <span>
+                        <img src="http://localhost:8080/SistemaCotizacion//imagenes/bota1.png" alt="">
+                    </span>
+                </div>
+                <i class="fa-solid fa-bars" id="btn"></i>
+            </div>
+            <ul class="nav_list" >
+                <li>
+                    <a href="http://localhost:8080/SistemaCotizacion/vista/vista_empresa.jsp">
+                        <i class="fa-solid fa-city"></i>
+                        <span class="links_name">Datos de la empresa</span>
+                    </a>
+                    <span class="tooltip">Datos empresa</span>
+                </li>
+                <li>
+                    <a href="http://localhost:8080/SistemaCotizacion/vista/vista_cliente.jsp">
+                        <i class="fa-sharp fa-solid fa-users"></i>
+                        <span class="links_name">Datos del cliente</span>
+                    </a>
+                    <span class="tooltip">Datos cliente</span>
+                </li>
+                <li>
+                    <a href="http://localhost:8080/SistemaCotizacion/vista/descripcionProducto.jsp">
+                        <i class="fa-solid fa-shoe-prints"></i>
+                        <span class="links_name">Datos del modelo</span> 
+                    </a>
+                    <span class="tooltip">Datos modelo</span>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                        <span class="links_name">Precio y condiciones</span> 
+                    </a>
+                    <span class="tooltip">Precio/Condiciones</span>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-list-ol"></i>
+                        <span class="links_name">Numeración y cotización</span> 
+                    </a>
+                    <span class="tooltip">Numeración</span>
+                </li>
+
+            </ul>
+        </div>
+        <div class="main_content">
+            <div class="contenedor">
+                <div class="sub-contenedor">
+                    <div class="search-container">
+                        <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+                        <input type="text" class="searchTerm" id="search" placeholder="Buscador...">
+                    </div>
+                    <a href=""><button><i class="fa-solid fa-user-plus"></i></button></a>
+                </div>
+            </div>
+            <div class="tabla_contenido">
+                <table class="contenido">                
+                    <tr>
+                        <td></td>
+                        <td>Imagen</td>
+                        <td>SKU</td>
+                        <td>Nombre</td>
+                        <td>Tipo producto</td>
+                        <td>Corte</td>
+                        <td>Color</td>
+                        <td>Forro</td>
+                        <td>Suela</td>
+                        <td>Planta</td>
+                        <td>Plantilla</td>
+                        <td>Marca</td>
+                        <td>Casco</td>
+                        <td>Corrida</td>
+                        <td>Construcción</td>
+                        <td>Precio</td>
+                        <td>MON - 113</td>
+                        <td>Otros:</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>Imagen</td>
+                        <td>7500501157416</td>
+                        <td>CMP-POWER 82-GAMUZA BEIGE-DIBASE BEIGE-CABALLERO</td>
+                        <td>Tipo producto</td>
+                        <td>ASNJIDNE</td>
+                        <td>BEIGE</td>
+                        <td>FASDMOKE</td>
+                        <td>DIBASE PU</td>
+                        <td>ASMDKOMEW</td>
+                        <td>PAMOSKDMKEW</td>
+                        <td>SICURO</td>
+                        <td>TERMOPLASTICO</td>
+                        <td>25/30</td>
+                        <td>PEGADO</td>
+                        <td>$254.00</td>
+                        <td>EEE</td>
+                        <td>AGUJETA COLOR NEGRO     </td>
+                    </tr>
+                    
+                </table>
+            </div>
+        </div>
+        <footer>
+
+        </footer>
+        <script type="text/javascript" src="javascript/funciones.js"></script>
+</body>
+</html>

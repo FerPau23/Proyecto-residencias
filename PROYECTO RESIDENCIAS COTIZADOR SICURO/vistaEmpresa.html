@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/dd088b7435.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/vistaEmpresa.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="left">
+            <h1>Bienvenid@</h1>
+        </div>
+        <div class="right">
+            <a href="index.html">Cerrar Sesión</a>
+        </div>
+    </header>
+    <div class="flex-container space-around">
+        <div class="sidebar">
+            <div class="logo_content">
+                <div class="logo">
+                    <span>
+                        <img src="./imagenes/bota1.png" alt="">
+                    </span>
+                </div>
+                <i class="fa-solid fa-bars" id="btn"></i>
+            </div>
+            <ul class="nav_list" >
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-users"></i>
+                        <span class="links_name">Alta y baja de vendedores</span>
+                    </a>
+                    <span class="tooltip">Alta y baja</span>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                        <span class="links_name">Cotizaciones vendedores</span>
+                    </a>
+                    <span class="tooltip">Cotizaciones</span>
+                </li>    
+            </ul>
+        </div>
+        <div class="main_content">
+            <div class="contenedor">
+                <div class="sub-contenedor">
+                    <div class="search-container">
+                        <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+                        <input type="text" class="searchTerm" id="search" placeholder="Buscador...">
+                    </div>
+                    <a href=""><button><i class="fa-solid fa-user-plus"></i></button></a>
+                </div>
+            </div>
+            <div class="tabla_contenido">
+                <table class="contenido">
+                    <tr>
+                        <td>Nombre</td>
+                        <td>Dirección</td>
+                        <td>Colonia</td>
+                        <td>Estado</td>
+                        <td>Ciudad</td>
+                        <td>C.P.</td>
+                        <td>Imagen</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    <footer>
+
+    </footer>
+</body>
+<script type="text/javascript" src="javascript/funciones.js"></script>
+
+</html>
